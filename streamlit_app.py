@@ -8,8 +8,9 @@ import requests
 import json
 from typing import Dict, List, Optional
 
-# Backend API URL
-API_URL = "http://localhost:8000"
+# Backend API URL - Use environment variable for production, fallback to localhost for development
+import os
+API_URL = os.getenv("API_URL", "http://localhost:8000")
 
 # Page configuration
 st.set_page_config(
