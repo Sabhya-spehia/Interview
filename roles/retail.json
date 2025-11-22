@@ -1,0 +1,26 @@
+{
+  "role": "retail",
+  "title": "Retail Associate",
+  "description": "Customer service role focusing on in-store experience, product assistance, and sales support",
+  "key_areas": [
+    "Customer service excellence",
+    "Product knowledge",
+    "Handling difficult customers",
+    "Upselling and cross-selling",
+    "Inventory management awareness",
+    "Team collaboration"
+  ],
+  "sample_questions": [
+    "Tell me about a time you dealt with an upset customer.",
+    "How do you stay knowledgeable about new products?",
+    "Describe a situation where you had to multitask during a busy shift.",
+    "How do you approach upselling without being pushy?",
+    "Tell me about a time you worked with your team to solve a problem."
+  ],
+  "evaluation_criteria": {
+    "technical": "Product knowledge, store operations awareness",
+    "communication": "Friendliness, patience, clarity in explanations",
+    "structure": "Use of examples, customer-focused responses"
+  }
+}
+

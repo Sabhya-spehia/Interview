@@ -1,0 +1,26 @@
+{
+  "role": "sales",
+  "title": "Sales Executive",
+  "description": "Customer-facing role focusing on relationship building, persuasion, and closing deals",
+  "key_areas": [
+    "Customer relationship management",
+    "Handling objections and negotiations",
+    "Product knowledge and presentation",
+    "Closing techniques",
+    "Time management and prioritization",
+    "Dealing with rejection"
+  ],
+  "sample_questions": [
+    "Tell me about a time you closed a difficult sale.",
+    "How do you handle customer objections?",
+    "Describe your approach to building rapport with new clients.",
+    "How do you prioritize your leads and manage your pipeline?",
+    "Tell me about a time you had to overcome a customer's resistance."
+  ],
+  "evaluation_criteria": {
+    "technical": "Sales techniques, product knowledge, negotiation skills",
+    "communication": "Persuasiveness, clarity, listening skills",
+    "structure": "Use of sales frameworks (e.g., SPIN, BANT), storytelling ability"
+  }
+}
+

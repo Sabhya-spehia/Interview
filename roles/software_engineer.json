@@ -1,0 +1,26 @@
+{
+  "role": "software_engineer",
+  "title": "Software Engineer",
+  "description": "Technical role focusing on software development, problem-solving, and system design",
+  "key_areas": [
+    "Technical skills and programming languages",
+    "Problem-solving and algorithmic thinking",
+    "System design and architecture",
+    "Collaboration and teamwork",
+    "Code quality and best practices",
+    "Handling technical challenges"
+  ],
+  "sample_questions": [
+    "Tell me about a challenging technical problem you solved recently.",
+    "How do you approach debugging a complex issue?",
+    "Describe a time when you had to learn a new technology quickly.",
+    "How do you ensure code quality in your projects?",
+    "Tell me about a project where you had to work with a team."
+  ],
+  "evaluation_criteria": {
+    "technical": "Depth of technical knowledge, problem-solving approach, code quality awareness",
+    "communication": "Ability to explain technical concepts clearly",
+    "structure": "Logical flow of answers, use of examples, completeness"
+  }
+}
+
